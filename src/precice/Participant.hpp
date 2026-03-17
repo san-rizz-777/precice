@@ -1,9 +1,14 @@
 #pragma once
 
+#include <atomic>
 #include <memory>
+#include <mutex>
 #include <precice/Version.h>
 #include <precice/export.h>
 #include <precice/span.hpp>
+#include <shared_mutex>
+#include "logging/LogMacros.hpp"
+#include "logging/Logger.hpp"
 #include "precice/Types.hpp"
 
 /**
@@ -1215,6 +1220,12 @@ private:
 
   // @brief To allow white box tests.
   friend struct testing::WhiteboxAccessor;
+
+  // mutex to lock the threads
+  mutable std::shared_mutex _mutex;
+  std::atomic<bool>         _finalizing{false}; // conditional variable with flag
+
+  static logging::Logger _log;
 };
 
 } // namespace precice

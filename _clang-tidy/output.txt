@@ -1,0 +1,33 @@
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/thirdparty/fmt/src/format.cc
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/src/drivers/validate.cpp
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/src/precice/impl/versions.cpp
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_xml_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_cplscheme_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_mapping_cxx.cxx
+/usr/lib/petscdir/petsc3.19/x86_64-linux-gnu-real/include/petscsys.h:99:6: error: "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h" [clang-diagnostic-error]
+   99 |     #error "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h"
+      |      ^
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_logging_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_query_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_com_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/src/drivers/main.cpp
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_action_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_time_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/src/drivers/version.cpp
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_precice_cxx.cxx
+/usr/lib/petscdir/petsc3.19/x86_64-linux-gnu-real/include/petscsys.h:99:6: error: "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h" [clang-diagnostic-error]
+   99 |     #error "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h"
+      |      ^
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_io_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/src/drivers/doc.cpp
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_profiling_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_partition_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_math_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_m2n_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_acceleration_cxx.cxx
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_utils_cxx.cxx
+/usr/lib/petscdir/petsc3.19/x86_64-linux-gnu-real/include/petscsys.h:99:6: error: "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h" [clang-diagnostic-error]
+   99 |     #error "PETSc was configured with OpenMPI but now appears to be compiling using a non-OpenMPI mpi.h"
+      |      ^
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/thirdparty/fmt/src/os.cc
+clang-tidy-18 -header-filter=/home/codebind/Documents/gsoc2026/precice/src/precice/impl/*cpp -p=. -quiet /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_mesh_cxx.cxx

@@ -218,6 +218,7 @@ void M2N::closeConnection()
   PRECICE_TRACE();
   closePrimaryRankConnection();
   closeDistributedConnections();
+  _compressor.stats().print();
 }
 
 void M2N::closePrimaryRankConnection()
@@ -277,6 +278,10 @@ void M2N::send(
       _interComm->receive(ack, 0);
       _interComm->send(ack, 0);
     }
+
+    // Dry-run compression to measure ratio and overhead
+    Event eDryRun("m2n.sendData.compressionDryRun", profiling::Synchronize);
+    _compressor.pack(itemsToSend.data(), itemsToSend.size());
 
     Event e("m2n.sendData", profiling::Synchronize);
 

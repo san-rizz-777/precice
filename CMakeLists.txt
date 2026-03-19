@@ -565,7 +565,16 @@ endif()
 
 # Setup profiling compression
 if (PRECICE_FEATURE_PROFILING_COMPRESSION)
-  target_link_libraries(preciceCore PUBLIC LibLZMA::LibLZMA)
+ target_link_libraries(preciceCore PUBLIC
+    LibLZMA::LibLZMA
+    ZLIB::ZLIB
+    ${ZSTD_LIBRARIES}
+    ${LZ4_LIBRARIES}
+  )
+  target_include_directories(preciceCore PRIVATE
+    ${ZSTD_INCLUDE_DIRS}
+    ${LZ4_INCLUDE_DIRS}
+  )
   target_compile_definitions(preciceCore PUBLIC PRECICE_COMPRESSION)
 endif()
 
@@ -944,3 +953,13 @@ add_custom_target(
   WORKING_DIRECTORY ${preCICE_SOURCE_DIR}
   USES_TERMINAL
   )
+
+
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(ZSTD REQUIRED libzstd)
+pkg_check_modules(LZ4  REQUIRED liblz4)
+pkg_check_modules(LZMA REQUIRED liblzma)
+
+target_include_directories(precice PRIVATE ${ZSTD_INCLUDE_DIRS} ${LZ4_INCLUDE_DIRS} ${LZMA_INCLUDE_DIRS})
+target_link_libraries(precice PRIVATE ${ZSTD_LIBRARIES} ${LZ4_LIBRARIES} ${LZMA_LIBRARIES} /usr/lib/x86_64-linux-gnu/libz.so)
+target_link_libraries(preciceCore PUBLIC /usr/lib/x86_64-linux-gnu/libz.so /usr/lib/x86_64-linux-gnu/liblzma.so /usr/lib/x86_64-linux-gnu/liblz4.so /usr/lib/x86_64-linux-gnu/libzstd.so)

@@ -157,6 +157,8 @@ target_sources(preciceCore
     src/logging/config/LogConfiguration.hpp
     src/m2n/BoundM2N.cpp
     src/m2n/BoundM2N.hpp
+    src/m2n/Datacompressor.cpp
+    src/m2n/Datacompressor.hpp
     src/m2n/DistributedComFactory.hpp
     src/m2n/DistributedCommunication.hpp
     src/m2n/GatherScatterComFactory.cpp
@@ -165,6 +167,8 @@ target_sources(preciceCore
     src/m2n/GatherScatterCommunication.hpp
     src/m2n/M2N.cpp
     src/m2n/M2N.hpp
+    src/m2n/M2ncompressor.cpp
+    src/m2n/M2ncompressor.hpp
     src/m2n/PointToPointComFactory.cpp
     src/m2n/PointToPointComFactory.hpp
     src/m2n/PointToPointCommunication.cpp

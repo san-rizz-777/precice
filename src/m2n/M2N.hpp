@@ -10,6 +10,7 @@
 #include "com/SharedPointer.hpp"
 #include "logging/Logger.hpp"
 #include "m2n/DistributedCommunication.hpp"
+#include "m2n/M2ncompressor.hpp"
 #include "mesh/SharedPointer.hpp"
 
 namespace precice {
@@ -261,6 +262,8 @@ private:
                        std::string_view remoteParticipant,
                        std::string_view localConfigHash,
                        std::string_view remoteInfo);
+
+  M2NCompressor _compressor;
 };
 
 /// struct giving access _useOnlyPrimaryCom

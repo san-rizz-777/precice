@@ -1,0 +1,26 @@
+311 warnings generated.
+154 warnings generated.
+900 warnings generated.
+2057 warnings generated.
+2369 warnings and 1 error generated.
+Error while processing /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_mapping_cxx.cxx.
+2214 warnings generated.
+3230 warnings generated.
+2769 warnings generated.
+154 warnings generated.
+838 warnings generated.
+594 warnings generated.
+152 warnings generated.
+1433 warnings and 1 error generated.
+Error while processing /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_precice_cxx.cxx.
+813 warnings generated.
+153 warnings generated.
+651 warnings generated.
+734 warnings generated.
+740 warnings generated.
+892 warnings generated.
+1356 warnings generated.
+998 warnings and 1 error generated.
+Error while processing /home/codebind/Documents/gsoc2026/precice/_clang-tidy/CMakeFiles/preciceCore.dir/Unity/unity_utils_cxx.cxx.
+135 warnings generated.
+975 warnings generated.
